@@ -1,0 +1,20 @@
+{
+  "name": "googletrans",
+  "package": "googletrans",
+  "version": "1.0.0",
+  "title": "مكتبة googletrans — مكتبة googletrans للغة APL للغة APL",
+  "description": "مكتبة googletrans للغة APL. كلمات عربية للغة APL تلف حزمة googletrans.",
+  "entry": "googletrans_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "googletrans"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "googletrans"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-googletrans"
+}
