@@ -3,7 +3,7 @@
  "package": "googletrans",
  "version": "1.0.0",
  "title": "مكتبة googletrans للغة APL",
- "description": "مكتبة googletrans للغة APL. كلمات عربية للغة APL تلف حزمة googletrans.",
+ "description": "الترجمة عبر Google Translate بأسماء عربية: الحصول على الرمز وتنفيذ الطلبات.",
  "entry": "googletrans_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
